@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="192" viewBox="0 0 1000 192">
+<rect x="4" y="4" width="992" height="184" rx="18" fill="#0b1220" stroke="#1f2a3a"/>
+<text x="30" y="30" font-family="'Fira Code','Courier New',monospace" font-size="13" fill="#6db33f" letter-spacing="3">// TECHNOLOGIES I WORK WITH</text>
+<g transform="translate(30,40)">
+<rect width="62" height="44" rx="22" fill="#0d1117" stroke="#ED8B00" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#ED8B00"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Java</text>
+</g><g transform="translate(106,40)">
+<rect width="132" height="44" rx="22" fill="#0d1117" stroke="#6DB33F" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#6DB33F"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Spring Boot</text>
+</g><g transform="translate(252,40)">
+<rect width="172" height="44" rx="22" fill="#0d1117" stroke="#6DB33F" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#6DB33F"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Spring Data JPA</text>
+</g><g transform="translate(438,40)">
+<rect width="112" height="44" rx="22" fill="#0d1117" stroke="#2f9e44" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#2f9e44"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Thymeleaf</text>
+</g><g transform="translate(564,40)">
+<rect width="72" height="44" rx="22" fill="#0d1117" stroke="#4479A1" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#4479A1"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">MySQL</text>
+</g><g transform="translate(650,40)">
+<rect width="112" height="44" rx="22" fill="#0d1117" stroke="#7a8691" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#7a8691"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Hibernate</text>
+</g><g transform="translate(776,40)">
+<rect width="112" height="44" rx="22" fill="#0d1117" stroke="#0e75b6" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#0e75b6"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">REST APIs</text>
+</g><g transform="translate(902,40)">
+<rect width="52" height="44" rx="22" fill="#0d1117" stroke="#8A2BE2" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#8A2BE2"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">RSA</text>
+</g><g transform="translate(30,102)">
+<rect width="72" height="44" rx="22" fill="#0d1117" stroke="#C71A36" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#C71A36"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Maven</text>
+</g><g transform="translate(116,102)">
+<rect width="162" height="44" rx="22" fill="#0d1117" stroke="#8b949e" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#8b949e"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Git and GitHub</text>
+</g><g transform="translate(292,102)">
+<rect width="92" height="44" rx="22" fill="#0d1117" stroke="#FF6C37" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#FF6C37"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">Postman</text>
+</g><g transform="translate(398,102)">
+<rect width="152" height="44" rx="22" fill="#0d1117" stroke="#087CFA" stroke-width="1.6"/>
+<circle cx="18" cy="22" r="5" fill="#087CFA"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>
+<text x="32" y="28" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3">IntelliJ IDEA</text>
+</g>
+</svg>

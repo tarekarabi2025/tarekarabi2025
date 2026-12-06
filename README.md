@@ -1,20 +1,117 @@
-<h1 align="center">Hi 👋, I'm Tarek Arabi</h1>
-<h3 align="center">Back - End Web Developer</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tarekarabi2025&label=Profile%20views&color=0e75b6&style=flat" alt="tarekarabi2025" /> </p>
+<img src="assets/header.svg" alt="Tarek Arabi - Back-End Web Developer" width="100%" />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tarekarabi2025" alt="tarekarabi2025" /></a> </p>
+<br/>
 
-- 🌱 I’m currently learning **SPRING - BOOT frame work**
+<a href="https://linkedin.com/in/tarek-arabi-09503419a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<img src="https://komarev.com/ghpvc/?username=tarekarabi2025&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="profile views" />
+<img src="https://img.shields.io/github/followers/tarekarabi2025?label=Followers&style=for-the-badge&logo=github&color=181717" alt="followers" />
+<img src="https://img.shields.io/badge/Open%20to-Opportunities-success?style=for-the-badge" alt="open to work" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/tarek-arabi-09503419a" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tarek-arabi-09503419a" height="30" width="40" /></a>
-</p>
+</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tarekarabi2025&show_icons=true&locale=en&layout=compact" alt="tarekarabi2025" /></p>
+<img src="assets/title-whoami.svg" width="100%" alt="About me" />
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tarekarabi2025&show_icons=true&locale=en" alt="tarekarabi2025" /></p>
+<div align="center">
+<img src="assets/terminal.svg" width="75%" alt="terminal" />
+</div>
+
+<br/>
+
+I'm a **Back-End Web Developer with 2 years of hands-on experience** building server-side applications with **Java**, **Spring Boot** and **MySQL**. I enjoy turning real business needs, like document workflows, secure file handling and tracking, into clean, reliable and maintainable systems.
+
+<table>
+<tr>
+<td width="50%">
+
+**🔭 What I do**
+- Design and build **RESTful APIs** and server-rendered web apps
+- Model relational databases with **MySQL** and **JPA/Hibernate**
+- Implement **security features**: authentication, authorization and cryptographic signing
+- Build **workflow and management systems**
+
+</td>
+<td width="50%">
+
+**🌱 What I'm working on**
+- Deepening **Spring Boot** (Spring Data JPA, Spring Security, validation)
+- Testing with **JUnit** and **Mockito**
+- Clean architecture and design patterns
+- **Docker** and basic CI/CD
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-stack.svg" width="100%" alt="Tech stack" />
+
+<div align="center">
+<img src="assets/integrations.svg" width="100%" alt="Technologies" />
+<br/>
+<img src="https://skillicons.dev/icons?i=java,spring,maven,mysql,html,css,git,github,postman,docker,intellij&theme=dark&perline=11" alt="skills" />
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-builds.svg" width="100%" alt="Featured builds" />
+
+<div align="center">
+
+<a href="https://github.com/tarekarabi2025/correspondence-management-system"><img src="assets/project-correspondence.svg" width="48%" alt="Correspondence Management System" /></a>
+<a href="https://github.com/tarekarabi2025/File-Signer"><img src="assets/project-file-signer.svg" width="48%" alt="File Signer" /></a>
+
+<a href="https://github.com/tarekarabi2025/centricTrackingSystem"><img src="assets/project-centric-tracking.svg" width="48%" alt="centricTrackingSystem" /></a>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-impact.svg" width="100%" alt="Impact" />
+
+<img src="assets/impact.svg" width="100%" alt="Impact at a glance" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-github.svg" width="100%" alt="GitHub stats" />
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=tarekarabi2025&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarekarabi2025&layout=compact&theme=tokyonight&hide_border=true" alt="top languages" />
+
+<img src="https://streak-stats.demolab.com?user=tarekarabi2025&theme=tokyonight&hide_border=true" alt="streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tarekarabi2025&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" />
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/title-live.svg" width="100%" alt="Live activity and connect" />
+
+<div align="center">
+
+<!-- Snake animation is generated by .github/workflows/main.yml onto the "output" branch -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tarekarabi2025/tarekarabi2025/output/github-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/tarekarabi2025/tarekarabi2025/output/github-snake.svg" />
+</picture>
+
+<br/><br/>
+
+I'm open to back-end opportunities, collaborations and conversations about Java and Spring Boot.
+
+<a href="https://linkedin.com/in/tarek-arabi-09503419a"><img src="https://img.shields.io/badge/Message%20me%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+
+<br/><br/>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+*Thanks for visiting. Let's build something great together!* ✨
+
+</div>

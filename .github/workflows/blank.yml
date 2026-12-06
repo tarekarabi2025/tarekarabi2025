@@ -1,0 +1,22 @@
+name: Validate SVG assets
+
+on:
+  push:
+    paths:
+      - "assets/**"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install xmllint
+        run: sudo apt-get update && sudo apt-get install -y libxml2-utils
+
+      - name: Check that every SVG is well-formed
+        run: |
+          for f in assets/*.svg; do
+            xmllint --noout "$f" && echo "OK  $f"
+          done
