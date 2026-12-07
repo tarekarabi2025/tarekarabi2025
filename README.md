@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Tarek Arabi - Java Backend Developer" width="100%" />
+<img src="assets/header.svg" alt="Tarek Arabi - SoftWare Engineer" width="100%" />
 
 <br/>
 
@@ -21,7 +21,7 @@
 
 <br/>
 
-I'm a **Java Back-End Developer with 2 years of hands-on experience** building server-side applications with **Java**, **Spring Boot** and **MySQL**. I enjoy turning real business needs, like document workflows, secure file handling and tracking, into clean, reliable and maintainable systems.
+I'm a **SoftWare Engineer with 2 years of hands-on experience** building server-side applications with **Java**, **Spring Boot** and **MySQL**. I enjoy turning real business needs, like document workflows, secure file handling and tracking, into clean, reliable and maintainable systems.
 
 <table>
 <tr>
