@@ -84,19 +84,12 @@ I'm a **Java Back-End Developer with 2 years of hands-on experience** building s
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/tarekarabi2025?style=for-the-badge&logo=github&color=f89820&labelColor=0d1117" alt="followers" />
-<img src="https://img.shields.io/github/stars/tarekarabi2025?style=for-the-badge&logo=github&color=e76f00&labelColor=0d1117&affiliations=OWNER" alt="stars" />
+<img src="assets/stats.svg" width="49%" alt="GitHub stats" />
+<img src="assets/top-langs.svg" width="49%" alt="Most used languages" />
 
-<br/><br/>
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=tarekarabi2025&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=f89820&icon_color=5382a1&text_color=f0f3f6&ring_color=e76f00" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarekarabi2025&layout=compact&hide_border=true&bg_color=0d1117&title_color=f89820&text_color=f0f3f6" alt="top languages" />
-
-<br/>
+<img src="assets/activity.svg" width="100%" alt="Contribution activity" />
 
 <img src="https://streak-stats.demolab.com?user=tarekarabi2025&hide_border=true&background=0d1117&ring=f89820&fire=e76f00&currStreakLabel=f89820&sideLabels=f0f3f6&currStreakNum=f0f3f6&sideNums=f0f3f6&dates=8b949e" alt="streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tarekarabi2025&hide_border=true&area=true&bg_color=0d1117&color=f89820&line=e76f00&point=f0f3f6&area_color=f89820&title_color=f89820" alt="activity graph" />
 
 </div>
 

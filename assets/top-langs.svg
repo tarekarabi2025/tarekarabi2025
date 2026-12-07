@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="200" viewBox="0 0 490 200" role="img"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f89820"/><stop offset=".5" stop-color="#e76f00"/><stop offset="1" stop-color="#5382a1"/></linearGradient>
+<clipPath id="clip"><rect width="490" height="200" rx="16"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0e17"/><stop offset="1" stop-color="#1b1208"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+<filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="40"/></filter>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f89820" stop-opacity=".45"/><stop offset="1" stop-color="#f89820" stop-opacity="0"/></linearGradient>
+<radialGradient id="vig" cx=".5" cy=".5" r=".8"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient>
+</defs><g clip-path="url(#clip)"><rect width="490" height="200" fill="url(#bg)"/><rect width="490" height="200" fill="url(#grid)"/>
+<circle cx="58.8" cy="30.0" r="100.0" fill="#f89820" opacity=".28" filter="url(#blur)"><animate attributeName="cx" values="58.8;117.6;58.8" dur="13s" repeatCount="indefinite"/></circle>
+<circle cx="431.2" cy="180.0" r="110.00000000000001" fill="#5382a1" opacity=".34" filter="url(#blur)"><animate attributeName="cx" values="431.2;362.6;431.2" dur="15s" repeatCount="indefinite"/></circle>
+<text x="28" y="30" font-family="'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#f89820" letter-spacing="3">// WAITING FOR FIRST RUN</text><text x="28" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#f0f3f6">Most Used Languages</text><text x="245.0" y="130.0" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b949e">Actions &#8594; Update Profile Stats &#8594; Run workflow</text><rect width="490" height="200" fill="url(#vig)"/></g>
+<rect x="1" y="1" width="488" height="198" rx="15" fill="none" stroke="url(#g)" stroke-opacity=".55" stroke-width="2"/></svg>
